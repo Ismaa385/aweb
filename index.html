@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprobar Nota del Alumno</title>
+    <script>
+        function comprobarNota() {
+
+            let nota = prompt("Introduce la nota del alumno (1-10):");
+            
+            nota = Number(nota);
+            
+            if (isNaN(nota) || nota < 1 || nota > 10) {
+                alert("Por favor, introduce un número válido entre 1 y 10.");
+                return; // Salimos de la función
+            }
+
+           
+            if (nota < 5) {
+                alert("El alumno suspende");
+            } else {
+                alert("El alumno aprueba");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Comprobar nota del alumno</h1>
+    <button onclick="comprobarNota()">Introducir nota</button>
+</body>
+</html>
